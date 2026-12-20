@@ -23,7 +23,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <commons-validator.version>1.11.0</commons-validator.version>
     <isbn-core.version>2.1.0</isbn-core.version>
-    <jaxb-runtime.version>4.0.9</jaxb-runtime.version>
+    <jaxb-runtime.version>4.0.10</jaxb-runtime.version>
     <log4j-core.version>2.26.1</log4j-core.version>
 
     <junit.version>6.1.3</junit.version>
